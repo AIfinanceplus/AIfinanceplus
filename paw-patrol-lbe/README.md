@@ -3,8 +3,8 @@
 > 独立商务沟通记录，非官方品牌网站，不代表已经获得授权。 / Independent correspondence tracker; not an official brand website or evidence of a granted licence.
 
 **邮件归档起始 / Archive start:** 2026-12-09 (Pacific Time)  
-**已核实邮件 / Verified correspondence:** 4 封发件 / sent · 4 封回信 / received（3 封自动回信 / automated replies · 1 封实质性答复 / substantive reply）  
-**最近检查 / Last check:** 2026-12-09 23:27 PT  
+**已核实邮件 / Verified correspondence:** 4 封发件 / sent · 5 封回信 / received（3 封自动回信 / automated replies · 2 封实质性答复 / substantive replies）  
+**最近检查 / Last check:** 2026-12-10 01:27 PT  
 **更新计划 / Update cadence:** 每两小时检查邮箱并刷新本页 / Check correspondence and refresh this page every two hours.
 
 ## 1. 商务进展 / Business status
@@ -13,8 +13,8 @@
 |---|---|---|
 | 广州艺洲人 / YZAV | 已发函，等待回复 / Sent; awaiting reply | 确认大陆LBE授权类别 / Confirm mainland China LBE scope |
 | Play Culture | 已收到实质性回复，愿意探讨合作 / Substantive reply; open to exploring cooperation | 确认单一IP授权范围及合作模式 / Clarify single-IP licensing scope and partnership model |
-| WildBrain CPLG — Evi Sari | 自动回信，提供LBE备用联系人 / Auto-reply; alternate LBE contact | 联系转介渠道 / Follow up through referral |
-| WildBrain CPLG — Benjamin Bao | 自动回信，出差中 / Auto-reply; travelling | 等待正式回复 / Await substantive response |
+| WildBrain CPLG — Evi Sari | 正式确认不代理该IP / Confirmed it does not represent the IP | 转向 Paramount 或 Spin Master / Contact Paramount or Spin Master |
+| WildBrain CPLG — Benjamin Bao | 已抄送公司正式答复 / Copied on the company's substantive reply | 不再作为直接授权渠道 / No longer a direct licensing lead |
 | Spin Master | 自动确认收件 / Automated acknowledgement | 确认授权归属 / Confirm responsible licensor |
 
 **目前没有任何正式授权、独家代理承诺、报价或项目审批。 / No formal licence, exclusivity, quotation or project approval has been obtained.**
@@ -103,13 +103,20 @@
 |---|---|
 | 已收到商务回复，双方可继续探讨中国大陆室内家庭娱乐中心及永久性主题游乐设施的开发合作。具体授权范围、单一汪汪队IP独立使用权、区域限制及商务条件尚待确认。对方邀请进一步沟通，私人联系方式不公开。 | A business response was received indicating openness to exploring development cooperation for indoor family entertainment centers and permanent themed attractions in mainland China. Specific licensing scope, standalone PAW Patrol IP rights, territorial restrictions and commercial terms remain unconfirmed. Further discussion was invited; private contact details are withheld. |
 
+### 09 · WildBrain CPLG — 实质性回信 / Substantive reply — 2026-12-09 23:32 PT
+
+| 中文（公开摘要） | English (public summary) |
+|---|---|
+| 全球实景娱乐业务负责人确认 WildBrain CPLG 不代理汪汪队，无法就相关权利提供授权建议或洽谈。建议直接联系 Paramount 或 Spin Master 寻找中国大陆适当的授权团队；尚未提供具体引荐人。 | WildBrain CPLG's global LBE lead confirmed that the company does not represent PAW Patrol and cannot advise on or discuss licensing these rights. Paramount or Spin Master were suggested as direct routes to the appropriate mainland China licensing team; no specific introduction was provided. |
+
 ## 4. 更新记录 / Update log
 
 | 日期（美国太平洋时间） / Date (Pacific Time) | 变更 / Change |
 |---|---|
 | 2026-12-09 | 初次归档：4 封发件、3 封自动回信。 / Initial archive: 4 outgoing emails, 3 automated replies. |
 | 2026-12-09 21:27 | 收到 Play Culture 首封实质性回复，进入初步合作沟通阶段。 / First substantive reply from Play Culture; preliminary cooperation discussions can proceed. |
-| 2026-12-09 23:27 | 邮箱复查：无新增相关邮件或退信，累计4封发件、4封回信（1封实质性答复）。 / Mailbox rechecked: no new relevant correspondence or delivery failures; totals remain 4 sent and 4 received (1 substantive reply). |
+| 2026-12-09 23:27 | 邮箱复查：无新增相关邮件或退信，累计4封发件、4封回信（1封实质性答复）。 / Mailbox rechecked: no new relevant correspondence or delivery failures; totals remain 4 sent and 4 received (1 substantive reply). | 
+| 2026-12-10 01:27 | WildBrain CPLG 确认不代理汪汪队，建议联系 Paramount 或 Spin Master；累计4封发件、5封回信（2封实质性答复）。 / WildBrain CPLG confirmed it does not represent PAW Patrol and suggested Paramount or Spin Master; totals: 4 sent, 5 received (2 substantive replies). |
 
 ---
 
