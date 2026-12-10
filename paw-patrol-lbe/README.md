@@ -3,8 +3,8 @@
 > 独立商务沟通记录，非官方品牌网站，不代表已经获得授权。 / Independent correspondence tracker; not an official brand website or evidence of a granted licence.
 
 **邮件归档起始 / Archive start:** 2026-12-09 (Pacific Time)  
-**已核实邮件 / Verified correspondence:** 4 封发件 / sent · 3 封自动回信 / automated replies · 0 封实质性答复 / substantive replies  
-**最近检查 / Last check:** 2026-12-09 PT  
+**已核实邮件 / Verified correspondence:** 4 封发件 / sent · 4 封回信 / received（3 封自动回信 / automated replies · 1 封实质性答复 / substantive reply）  
+**最近检查 / Last check:** 2026-12-09 21:27 PT  
 **更新计划 / Update cadence:** 每两小时检查邮箱并刷新本页 / Check correspondence and refresh this page every two hours.
 
 ## 1. 商务进展 / Business status
@@ -12,7 +12,7 @@
 | 对接方 / Organization | 状态 / Status | 下一步 / Next step |
 |---|---|---|
 | 广州艺洲人 / YZAV | 已发函，等待回复 / Sent; awaiting reply | 确认大陆LBE授权类别 / Confirm mainland China LBE scope |
-| Play Culture | 已发函，等待回复 / Sent; awaiting reply | 确认独立主题场馆合作模式 / Confirm standalone venue model |
+| Play Culture | 已收到实质性回复，愿意探讨合作 / Substantive reply; open to exploring cooperation | 确认单一IP授权范围及合作模式 / Clarify single-IP licensing scope and partnership model |
 | WildBrain CPLG — Evi Sari | 自动回信，提供LBE备用联系人 / Auto-reply; alternate LBE contact | 联系转介渠道 / Follow up through referral |
 | WildBrain CPLG — Benjamin Bao | 自动回信，出差中 / Auto-reply; travelling | 等待正式回复 / Await substantive response |
 | Spin Master | 自动确认收件 / Automated acknowledgement | 确认授权归属 / Confirm responsible licensor |
@@ -97,11 +97,19 @@
 |---|---|
 | 正在商务出差，邮箱访问有限，将尽早回复；提供了紧急联系渠道。尚未就授权类别作出答复。 | Currently travelling for business with limited email access and will respond as early as possible; an urgent contact channel was provided. No substantive licensing determination was made. |
 
+### 08 · Play Culture — 实质性回信 / Substantive reply — 2026-12-09 21:06 PT
+
+| 中文（公开摘要） | English (public summary) |
+|---|---|
+| 已收到商务回复，双方可继续探讨中国大陆室内家庭娱乐中心及永久性主题游乐设施的开发合作。具体授权范围、单一汪汪队IP独立使用权、区域限制及商务条件尚待确认。对方邀请进一步沟通，私人联系方式不公开。 | A business response was received indicating openness to exploring development cooperation for indoor family entertainment centers and permanent themed attractions in mainland China. Specific licensing scope, standalone PAW Patrol IP rights, territorial restrictions and commercial terms remain unconfirmed. Further discussion was invited; private contact details are withheld. |
+
 ## 4. 更新记录 / Update log
 
 | 日期（美国太平洋时间） / Date (Pacific Time) | 变更 / Change |
 |---|---|
 | 2026-12-09 | 初次归档：4 封发件、3 封自动回信。 / Initial archive: 4 outgoing emails, 3 automated replies. |
+
+| 2026-12-09 21:27 | 收到 Play Culture 首封实质性回复，进入初步合作沟通阶段。 / First substantive reply from Play Culture; preliminary cooperation discussions can proceed. |
 
 ---
 
